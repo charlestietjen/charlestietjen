@@ -1,5 +1,5 @@
-Hi there, I'm Charles or "LowLevelGoblin" on non-professional platforms.
+Hi there, I'm Charles or "goblinhours" on non-professional platforms.
 
-I'm a full stack web developer and hobbyist video game developer/modder.
+I'm a software engineer, tech generalist and constant tinkerer/explorer.
 
-You'll find repos for both school projects, most, if not all, web dev as well as my hobby projects, mostly mods and game jam submissions.
+Most repos are private, most public are MIT licensed.
